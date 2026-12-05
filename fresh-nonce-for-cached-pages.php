@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name:       Fresh Nonce for Cached Pages
+ * Plugin URI:        https://github.com/RyukSniper/fresh-nonce-for-cached-pages
  * Description:       Fixes forms and buttons that silently stop working on cached pages because the nonce baked into the cached HTML has expired. Fetches a fresh nonce right before the click, and lets guests read selected REST routes even with a stale wp_rest nonce.
  * Version:           1.0.0
  * Requires at least: 5.8
